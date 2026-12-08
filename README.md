@@ -42,7 +42,7 @@
 
 **Keep the secrets.** `AUTH_SECRET` signs sessions and `ENCRYPTION_SECRET` encrypts saved AI keys. Keep a copy with your backups; a restore with new values signs everyone out and loses saved keys.
 
-**Resources.** RESOURCES_PLACEHOLDER
+**Resources.** Measured on Railway: Reactive Resume uses about 0.2 GB at rest and 0.4–0.5 GB while many PDF and DOCX exports, uploads and edits run at once; Postgres about 0.1–0.2 GB. Node.js sizes its memory to the service's limit, so it runs within the Free plan's 0.5 GB per service (1,500 requests under load with no restart); for a shared instance with many users, give it 1 GB. Below 400 MB the service shows a page saying so instead of restarting in a loop.
 
 Notes and limits:
 
