@@ -1,0 +1,7 @@
+{
+  "name": "Reactive Resume",
+  "description": "Reactive Resume v6 resume builder + Postgres, your account set at boot.",
+  "category": "Other",
+  "image": "https://raw.githubusercontent.com/two-workspaces/reactive-resume/main/icon.svg",
+  "short_name": "Reactive Resume Server"
+}
