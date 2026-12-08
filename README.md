@@ -2,7 +2,7 @@
 
 [![Deploy on Railway](https://railway.com/button.svg)](https://railway.com/deploy/reactive-resume-server?referralCode=sLjDXb&utm_medium=integration&utm_source=button&utm_campaign=reactive-resume)
 
-[Reactive Resume](https://github.com/amruthpillai/reactive-resume) is a free and open-source resume builder: write your resume in a live editor, pick from a dozen templates, export a PDF, share it on a public link, and keep cover letters and job applications next to it, with an optional AI assistant on your own provider key. This template runs Reactive Resume v6 (the official image, pinned to a release) with its own Postgres, keeps your uploads on a Railway volume, and creates your account for you on the first boot, with public sign-up closed.
+[Reactive Resume](https://github.com/reactive-resume/reactive-resume) is a free and open-source resume builder: write your resume in a live editor, pick from a dozen templates, export a PDF, share it on a public link, and keep cover letters and job applications next to it, with an optional AI assistant on your own provider key. This template runs Reactive Resume v6 (the official image, pinned to a release) with its own Postgres, keeps your uploads on a Railway volume, and creates your account for you on the first boot, with public sign-up closed.
 
 ## About Hosting Reactive Resume
 
@@ -24,7 +24,7 @@
 
 ### Deployment Dependencies
 
-- [Reactive Resume on GitHub](https://github.com/amruthpillai/reactive-resume)
+- [Reactive Resume on GitHub](https://github.com/reactive-resume/reactive-resume)
 - [Reactive Resume self-hosting documentation](https://docs.rxresu.me/self-hosting/docker)
 - [Template source on GitHub](https://github.com/two-workspaces/reactive-resume)
 

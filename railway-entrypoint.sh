@@ -87,7 +87,7 @@ if [ "${users:-0}" = 0 ]; then
 	users=$(node /railway/db.cjs 'select count(*) from "user"' 2>/dev/null || echo 0)
 	if [ "${users:-0}" = 0 ]; then
 		if [ "$rc" = 3 ]; then
-			notice "Reactive Resume did not start while creating your account: $(grep -v '^\s*$' /tmp/seed.log | tail -n 4 | sed -E 's#postgres(ql)?://[^ ]+#[DATABASE_URL]#g' | cut -c1-300 | tr '\n' ' ')"
+			notice "Reactive Resume did not start while creating your account. $(node /railway/reason.cjs /tmp/seed.log)"
 		fi
 		notice "Creating your account failed: ${out:-no answer}"
 	fi
@@ -103,6 +103,6 @@ trap 'kill -TERM "$pid" 2>/dev/null; wait "$pid"; exit 0' TERM INT
 started=$(date +%s)
 wait "$pid"; code=$?
 if [ "$code" != 0 ] && [ $(($(date +%s) - started)) -lt 300 ]; then
-	notice "Reactive Resume stopped at startup (exit $code): $(grep -v '^\s*$' /tmp/server.log | tail -n 4 | sed -E 's#postgres(ql)?://[^ ]+#[DATABASE_URL]#g' | cut -c1-300 | tr '\n' ' ')"
+	notice "Reactive Resume stopped at startup (exit $code). $(node /railway/reason.cjs /tmp/server.log)"
 fi
 exit "$code"
