@@ -4,5 +4,6 @@
   "category": "Other",
   "image": "https://raw.githubusercontent.com/two-workspaces/reactive-resume/main/icon.svg",
   "short_name": "Reactive Resume Server",
-  "id": "9d83c0c5-e82d-4d1a-91a9-abc114aa8323"
+  "id": "9d83c0c5-e82d-4d1a-91a9-abc114aa8323",
+  "published": true
 }
